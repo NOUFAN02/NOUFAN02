@@ -23,7 +23,7 @@
 | **Currently** | Cybersecurity aspirant, pursuing MSc Computer Science at **Digital University Kerala** |
 | **Role** | Tech Lead, **IEDC**, Digital University Kerala |
 | **Focus** | Network security, ethical hacking and SOC, IoT / IoMT security, applied cryptography |
-| **Building** | Real-world security projects, including a proxy server with threat detection |
+| **Building** | Something on SCA mainly for Iot Devices |
 | **Goal** | A career as a Network Security Analyst or SOC Analyst |
 | **Location** | Kerala, India |
 
