@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=700&lines=Network+Security+Analyst+%7C+SOC+Analyst;Tech+Lead+%40+IEDC%2C+Digital+University+Kerala;Learning+by+building+real+security+projects)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=700&lines=Network+Security+Analyst+%7C+IOT+Security;Tech+Lead+%40+IEDC%2C+Digital+University+Kerala;Learning+by+building+real+security+projects)](https://git.io/typing-svg)
 
 </div>
 
@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img src="./assets/about-card.svg" width="760" alt="Animated card: Cybersecurity Aspirant, Network Security Analyst, SOC Analyst" />
+<img src="./assets/about-card.svg" width="760" alt="Animated card: Cybersecurity Aspirant, Network Security,Iot Security" />
 
 </div>
 
